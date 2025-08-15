@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScoutX - Web3 Deal Flow Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h1 class="logo">ScoutX</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link" data-page="home">Home</a>
+                <a href="#" class="nav-link" data-page="deals">Deals</a>
+                <a href="#" class="nav-link" data-page="dashboard">Dashboard</a>
+                <button class="btn btn--primary wallet-connect">Connect Wallet</button>
+                <div class="user-profile hidden">
+                    <span class="user-name">John Doe</span>
+                    <div class="user-role">Investor</div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Landing Page -->
+        <section id="home-page" class="page active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">The Premier Web3 Deal Flow Marketplace</h1>
+                        <p class="hero-subtitle">Connect founders, investors, and scouts in a trusted, blockchain-powered environment. Discover opportunities, build relationships, and grow the Web3 ecosystem.</p>
+                        
+                        <!-- Role Selection Cards -->
+                        <div class="role-cards">
+                            <div class="role-card" data-role="founder">
+                                <div class="role-icon">🚀</div>
+                                <h3>I'm a Founder</h3>
+                                <p>Raise funding for your Web3 startup and connect with investors</p>
+                                <button class="btn btn--primary role-btn">Get Started</button>
+                            </div>
+                            
+                            <div class="role-card" data-role="investor">
+                                <div class="role-icon">💰</div>
+                                <h3>I'm an Investor</h3>
+                                <p>Discover promising Web3 projects and investment opportunities</p>
+                                <button class="btn btn--primary role-btn">Explore Deals</button>
+                            </div>
+                            
+                            <div class="role-card" data-role="scout">
+                                <div class="role-icon">🔍</div>
+                                <h3>I'm a Scout</h3>
+                                <p>Refer deals and earn commissions from successful connections</p>
+                                <button class="btn btn--primary role-btn">Start Scouting</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">342</div>
+                            <div class="stat-label">Total Deals</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">$127M</div>
+                            <div class="stat-label">Funds Raised</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">$2.3M</div>
+                            <div class="stat-label">Scout Commissions</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">12.5K</div>
+                            <div class="stat-label">Active Users</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="activity-section">
+                <div class="container">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon success">💰</div>
+                            <div class="activity-content">
+                                <p><strong>DecentraCred raised $2.5M Series Seed</strong></p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon info">🔍</div>
+                            <div class="activity-content">
+                                <p><strong>David Park referred MetaIdentity to Blockchain Ventures</strong></p>
+                                <span class="activity-time">5 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon warning">⭐</div>
+                            <div class="activity-content">
+                                <p><strong>Crypto Capital Partners bookmarked NFT Nexus</strong></p>
+                                <span class="activity-time">1 day ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Page -->
+        <section id="dashboard-page" class="page">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1>Dashboard</h1>
+                    <div class="user-role-indicator">
+                        <span id="current-user-role">Investor</span>
+                    </div>
+                </div>
+
+                <!-- Founder Dashboard -->
+                <div id="founder-dashboard" class="dashboard-content">
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <h3>Submission Pipeline</h3>
+                            <div class="pipeline-status">
+                                <div class="status-item">
+                                    <span class="status-label">Under Review</span>
+                                    <span class="status-count">2</span>
+                                </div>
+                                <div class="status-item">
+                                    <span class="status-label">Investor Interest</span>
+                                    <span class="status-count">5</span>
+                                </div>
+                                <div class="status-item">
+                                    <span class="status-label">In Discussion</span>
+                                    <span class="status-count">3</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <h3>Analytics</h3>
+                            <div class="analytics-grid">
+                                <div class="metric">
+                                    <div class="metric-value">1,234</div>
+                                    <div class="metric-label">Profile Views</div>
+                                </div>
+                                <div class="metric">
+                                    <div class="metric-value">89</div>
+                                    <div class="metric-label">Pitch Downloads</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card quick-actions">
+                            <h3>Quick Actions</h3>
+                            <button class="btn btn--primary btn--full-width">Submit New Project</button>
+                            <button class="btn btn--outline btn--full-width">Update Pitch Deck</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Investor Dashboard -->
+                <div id="investor-dashboard" class="dashboard-content active">
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <h3>Deal Flow Pipeline</h3>
+                            <div class="pipeline-summary">
+                                <div class="pipeline-item">
+                                    <span>New Deals</span>
+                                    <span class="badge">12</span>
+                                </div>
+                                <div class="pipeline-item">
+                                    <span>Under Review</span>
+                                    <span class="badge">5</span>
+                                </div>
+                                <div class="pipeline-item">
+                                    <span>Due Diligence</span>
+                                    <span class="badge">3</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <h3>Portfolio Overview</h3>
+                            <div class="portfolio-stats">
+                                <div class="portfolio-metric">
+                                    <div class="metric-value">$2.5M</div>
+                                    <div class="metric-label">Total Invested</div>
+                                </div>
+                                <div class="portfolio-metric">
+                                    <div class="metric-value">12</div>
+                                    <div class="metric-label">Active Investments</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <h3>Recently Bookmarked</h3>
+                            <div class="bookmarked-deals">
+                                <div class="deal-item">
+                                    <span class="deal-emoji">🏦</span>
+                                    <div class="deal-info">
+                                        <div class="deal-name">DecentraCred</div>
+                                        <div class="deal-stage">Seed • $2.5M</div>
+                                    </div>
+                                </div>
+                                <div class="deal-item">
+                                    <span class="deal-emoji">🎨</span>
+                                    <div class="deal-info">
+                                        <div class="deal-name">NFT Nexus</div>
+                                        <div class="deal-stage">Series A • $8M</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scout Dashboard -->
+                <div id="scout-dashboard" class="dashboard-content">
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <h3>Commission Tracking</h3>
+                            <div class="commission-stats">
+                                <div class="commission-metric">
+                                    <div class="metric-value">$125K</div>
+                                    <div class="metric-label">Total Earned</div>
+                                </div>
+                                <div class="commission-metric">
+                                    <div class="metric-value">$15K</div>
+                                    <div class="metric-label">Pending</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <h3>Reputation Score</h3>
+                            <div class="reputation-display">
+                                <div class="reputation-score">95</div>
+                                <div class="reputation-details">
+                                    <div class="rep-item">
+                                        <span>Deals Referred: 23</span>
+                                    </div>
+                                    <div class="rep-item">
+                                        <span>Success Rate: 78%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <h3>Recent Referrals</h3>
+                            <div class="referral-list">
+                                <div class="referral-item">
+                                    <div class="referral-status success"></div>
+                                    <div class="referral-info">
+                                        <div class="referral-name">MetaIdentity</div>
+                                        <div class="referral-detail">Funded • $6M</div>
+                                    </div>
+                                </div>
+                                <div class="referral-item">
+                                    <div class="referral-status pending"></div>
+                                    <div class="referral-info">
+                                        <div class="referral-name">GameDAO Protocol</div>
+                                        <div class="referral-detail">Under Review</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals Browse Page -->
+        <section id="deals-page" class="page">
+            <div class="container">
+                <div class="deals-header">
+                    <h1>Discover Web3 Opportunities</h1>
+                    <div class="deals-controls">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search deals..." class="search-input">
+                            <button class="search-btn">🔍</button>
+                        </div>
+                        <div class="filter-controls">
+                            <select class="filter-select" id="stage-filter">
+                                <option value="">All Stages</option>
+                                <option value="pre-seed">Pre-Seed</option>
+                                <option value="seed">Seed</option>
+                                <option value="series-a">Series A</option>
+                            </select>
+                            <select class="filter-select" id="sector-filter">
+                                <option value="">All Sectors</option>
+                                <option value="defi">DeFi</option>
+                                <option value="nfts">NFTs</option>
+                                <option value="gamefi">GameFi</option>
+                                <option value="climate">Climate</option>
+                                <option value="identity">Identity</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="deals-grid" id="deals-grid">
+                    <!-- Deals will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Deal Detail Modal -->
+        <div id="deal-modal" class="modal hidden">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <div class="deal-detail">
+                    <div class="deal-header">
+                        <div class="deal-logo" id="modal-logo">🏦</div>
+                        <div class="deal-title-section">
+                            <h2 id="modal-title">DecentraCred</h2>
+                            <p id="modal-tagline">Decentralized Credit Scoring for Web3</p>
+                        </div>
+                        <div class="deal-actions">
+                            <button class="btn btn--primary">Connect</button>
+                            <button class="btn btn--outline bookmark-btn">⭐</button>
+                        </div>
+                    </div>
+                    
+                    <div class="deal-content">
+                        <div class="deal-description">
+                            <h3>About</h3>
+                            <p id="modal-description">Revolutionary blockchain-based credit scoring system...</p>
+                        </div>
+                        
+                        <div class="deal-metrics">
+                            <h3>Key Metrics</h3>
+                            <div class="metrics-grid">
+                                <div class="metric-item">
+                                    <span class="metric-label">Stage</span>
+                                    <span class="metric-value" id="modal-stage">Seed</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-label">Target</span>
+                                    <span class="metric-value" id="modal-target">$2.5M</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-label">Sector</span>
+                                    <span class="metric-value" id="modal-sector">DeFi</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-label">Team</span>
+                                    <span class="metric-value" id="modal-team">8 people</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="deal-founder">
+                            <h3>Founder</h3>
+                            <div class="founder-info">
+                                <div class="founder-avatar">👩‍💼</div>
+                                <div class="founder-details">
+                                    <div class="founder-name" id="modal-founder">Sarah Chen</div>
+                                    <div class="founder-location" id="modal-location">Singapore</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Role Selection Modal -->
+        <div id="role-modal" class="modal hidden">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <div class="role-selection">
+                    <h2>Welcome to ScoutX</h2>
+                    <p>Choose your role to get started with your personalized dashboard</p>
+                    <div class="role-options">
+                        <button class="role-option-btn" data-role="founder">
+                            <span class="role-emoji">🚀</span>
+                            <span class="role-title">Founder</span>
+                        </button>
+                        <button class="role-option-btn" data-role="investor">
+                            <span class="role-emoji">💰</span>
+                            <span class="role-title">Investor</span>
+                        </button>
+                        <button class="role-option-btn" data-role="scout">
+                            <span class="role-emoji">🔍</span>
+                            <span class="role-title">Scout</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
